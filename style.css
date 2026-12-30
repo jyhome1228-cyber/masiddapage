@@ -43,3 +43,24 @@
 .sections>.pane-title{position:sticky;top:0;background:#fff;z-index:3}
 .sections>.section-controls{position:sticky;top:62px;background:#fff;z-index:3}
 @media(max-width:760px){.sections>.section-controls{top:49px}}
+/* Per-section typography and geometry controls */
+.export-panel{width:220px;max-height:calc(100dvh - 65px);overflow-y:auto}
+.export-group{font-size:11px;font-weight:700;padding:12px 10px 5px;color:var(--muted);border-top:1px solid var(--line)}
+.export-group:first-child{border-top:0}
+.export-panel button{font-size:12px;padding:10px}
+.layout-editor{border:1px solid var(--line);background:#fff}
+.layout-editor summary{cursor:pointer;font-size:12px;font-weight:700;padding:13px 12px;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.layout-editor summary::-webkit-details-marker{display:none}
+.layout-editor summary::after{content:'+';font-size:17px;color:var(--pink);font-weight:600;line-height:1}
+.layout-editor[open] summary::after{content:'−'}
+.layout-settings{padding:0 12px 12px;display:flex;flex-direction:column;gap:13px}
+.layout-control{display:grid;grid-template-columns:1fr auto;align-items:center;gap:3px 8px}
+.layout-control label,.layout-color label{font-size:12px;font-weight:600}
+.layout-control input[type=range]{grid-column:1/-1;width:100%;margin:4px 0;accent-color:var(--pink);cursor:pointer;min-width:0}
+.layout-value{display:flex;gap:5px;align-items:center;font-size:11px;color:var(--muted)}
+.layout-value input{width:62px;padding:6px;border:1px solid var(--line);background:#fff;color:var(--ink);text-align:right;font-size:12px;border-radius:0}
+.layout-color{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.layout-color input{width:42px;height:28px;border:1px solid var(--line);padding:2px;background:white;cursor:pointer}
+.layout-footer{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:11px;color:var(--muted);padding-top:9px;border-top:1px solid var(--line)}
+.layout-footer button{background:#fff;border:0;padding:5px 0;color:var(--pink);font-size:11px;font-weight:700}
+@media(max-width:760px){.layout-value input{font-size:16px;width:72px}.layout-control input[type=range]{min-height:25px}.layout-editor summary{min-height:44px}.export-panel{top:37px}}
