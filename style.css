@@ -64,3 +64,10 @@
 .layout-footer{display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:11px;color:var(--muted);padding-top:9px;border-top:1px solid var(--line)}
 .layout-footer button{background:#fff;border:0;padding:5px 0;color:var(--pink);font-size:11px;font-weight:700}
 @media(max-width:760px){.layout-value input{font-size:16px;width:72px}.layout-control input[type=range]{min-height:25px}.layout-editor summary{min-height:44px}.export-panel{top:37px}}
+/* Clearly visible project, section and field reset actions. */
+.reset-project{color:#b9235b}
+.field-label button:disabled{visibility:visible;opacity:.38}
+.field-label button:not(:disabled){color:#c32562;text-decoration:underline;text-underline-offset:3px}
+#resetSection{color:#c32562;font-weight:600}
+@media(max-width:760px){.header{padding:0 10px;gap:5px}.brand img{width:79px}.header-actions{gap:3px}.header-actions .button{padding:7px 6px;font-size:10px}.reset-project{white-space:nowrap}}
+@media(max-width:355px){.header{padding:0 6px;gap:4px}.brand img{width:62px}.header-actions .button{padding:6px 4px;font-size:10px}.header-actions{gap:2px}}
